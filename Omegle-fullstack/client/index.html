@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Network</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <div class="main-hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Verified peers.<br>Unfiltered connections.</h1>
+      <div id="g_id_onload"
+         data-client_id="713957814095-43tt2hsk8egdiq30m0e6jkmsa0r561io.apps.googleusercontent.com"
+         data-callback="handleGoogleLogin"
+         data-auto_prompt="false">
+      </div>
+      <div class="auth-box">
+        <div class="g_id_signin" data-type="standard" data-theme="outline" data-size="large" data-shape="pill"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    function handleGoogleLogin(response) {
+      sessionStorage.setItem('google_token', response.credential);
+      location.href = '/video.html';
+    }
+  </script>
+</body>
+</html>

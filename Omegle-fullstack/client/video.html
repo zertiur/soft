@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Network - Live</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="videostyle.css" rel="stylesheet">
+</head>
+<body>
+  <div id="matchmaker-screen" class="matchmaker-full">
+    <div class="match-content">
+      <div class="radar-circle">
+        <div class="radar-sweep"></div>
+        <div class="radar-dot"></div>
+      </div>
+    </div>
+    <div>
+      <!-- FIX: added match-status element that index.js references -->
+      <p id="match-status"></p>
+      <p id="funny-phrase">Finding u a human....</p>
+    </div>
+  </div>
+
+  <div class="app-viewport">
+    <div class="video-stage">
+      <video id="video" autoplay playsinline class="bg-video"></video>
+      <div class="local-view">
+        <video id="my-video" autoplay muted playsinline></video>
+      </div>
+      <div class="action-pill">
+        <button id="skip-btn" class="btn primary">Next Peer</button>
+        <button id="logout-btn" class="btn secondary">Leave</button>
+      </div>
+    </div>
+    <aside class="chat-panel">
+      <div class="chat-header">ENCRYPTED_CHANNEL</div>
+      <div id="chat-box" class="chat-messages"></div>
+      <div class="input-area">
+        <input type="text" id="chat-input" placeholder="Secure message..." autocomplete="off">
+        <button id="send-btn">Send</button>
+      </div>
+    </aside>
+  </div>
+  <script src="./index.js" type="module"></script>
+</body>
+</html>
